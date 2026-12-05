@@ -1,4 +1,6 @@
-## Hi there 👋
+This is my first Git Repositary.
+<br>
+Author - Shreya Padalkar
 
 <!--
 **shreyapadalkar/shreyapadalkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
